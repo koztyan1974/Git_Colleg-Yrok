@@ -1,0 +1,19 @@
+body{
+    background-color: rgb(rgb(95, 192, 39), rgb(24, 104, 24), rgb(5, 129, 98));
+}
+#top-banner {
+    
+    top: 0;
+    width: 100%;
+    z-index: 100;
+}
+
+#photo{
+    width: 20%;
+}
+
+body{
+    background-image: url(https://img.freepik.com/free-photo/colorful-shopping-bags_23-2147652050.jpg);
+    background-size: 1300px;
+    background-attachment: fixed;
+}
